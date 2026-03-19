@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/.
+    <title>Meu código Html</title>
+  </head>
+  <body>
+    <div class="conteudo" id="texte">
+       Esse é o meu código HTML
+    </div>
+
+    <div class="conteudo" id="texte">
+       Usando e modificando tags.
+    </div>
+
+  </body>
+ </html>

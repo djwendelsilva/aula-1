@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+ display: grid;
+ height: 100vh;
+ padding: 10px;
+ gap: 10px;
+ background-color: #f0f0f0;
+
+ grid-template-columns: 150px 1fr 200px;
+ grid-template-rows: 80px 1fr 60px;
+ 
+ grid-template-areas: 
+        "header header header"
+        "nav main aside"
+        "footer footer footer"; 
+}
+
+.item{
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*Atribuição das áreas aos itens*/
+.header {
+    background-color: #2c3e50;
+    grid-area: header;
+}
+
+.nav {
+    background-color: #3498db;
+    grid-area: nav;
+}
+
+.main {
+    background-color: #2ecc71;
+    grid-area: main;
+}
+
+.aside {
+    background-color: #e67e22;
+    grid-area: aside;
+}
+
+.footer {
+    background-color: #9b59b6;
+    grid-area: footer;
+}

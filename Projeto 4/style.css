@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;  
+
+}
+
+#container div{
+    width: 100px;
+}  
+
+#item1{
+    background-color: red;
+    order: 3;
+}
+
+#item2{
+    background-color: green; 
+    order: 1;
+}
+
+#item3{
+    background-color: red;
+    align-self: center;
+    order: 2;
+}  
+
+#container{
+    display: flex;
+    justify-content: space-between;
+}
